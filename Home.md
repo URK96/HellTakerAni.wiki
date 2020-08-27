@@ -1,6 +1,6 @@
 # HellTakerAni 사용법 (HellTakerAni Instruction)
 
-1. 기본 사용법 (Basic)
+### 1. 기본 사용법 (Basic)
 
 하단 작업표시줄 기준으로 오른쪽 아래의 트레이 아이콘에서 전체적인 조작이 가능합니다.
 
@@ -10,7 +10,7 @@ Overall operation is possible on the lower right tray icon based on the bottom t
 ***
 
 
-2. 캐릭터 조작 (Control Character)
+### 2. 캐릭터 조작 (Control Character)
 
 하단 트레이 아이콘의 메뉴에서 Character 항목을 통해 캐릭터를 추가할 수 있습니다.
 
@@ -27,7 +27,7 @@ You can remove characters through the 'Remove' item in each Character animation 
 
 
 
-3. 음악 조작 (Control Music)
+### 3. 음악 조작 (Control Music)
 
 하단 트레이 아이콘의 메뉴에서 Music 항목을 통해 재생할 음악을 선택할 수 있습니다.
 
